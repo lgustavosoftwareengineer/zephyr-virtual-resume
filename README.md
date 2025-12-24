@@ -4,6 +4,10 @@ Virtual resume application built with React, TypeScript, and Tailwind CSS, deplo
 
 > **Note:** This project uses Zephyr Cloud for deployment
 
+## Live Demo
+
+🌐 **Deployed Application**: [https://t-web-latest-luiz-gustavo-zephyr-virtual-resume-zephy-b6726f-ze.zephyrcloud.app/](https://t-web-latest-luiz-gustavo-zephyr-virtual-resume-zephy-b6726f-ze.zephyrcloud.app/)
+
 ## Project Structure
 
 - **zephyr_virtual_resume**: Main application containing all components (port 3000)
@@ -68,6 +72,11 @@ pnpm install
    # Zephyr will create an environment automatically
    # Zephyr will deploy and provide the final URL
    ```
+
+### Live Deployment
+
+The application is currently deployed and accessible at:
+- **Production URL**: [https://t-web-latest-luiz-gustavo-zephyr-virtual-resume-zephy-b6726f-ze.zephyrcloud.app/](https://t-web-latest-luiz-gustavo-zephyr-virtual-resume-zephy-b6726f-ze.zephyrcloud.app/)
 
 ### Important Notes
 
