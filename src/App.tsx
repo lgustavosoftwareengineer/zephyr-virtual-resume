@@ -8,7 +8,7 @@ const App = () => {
       <header className="bg-white shadow-sm border-b">
         <div className="max-w-7xl mx-auto px-4 py-6 flex items-center gap-4">
           <img 
-            src="/profile-image.jpg" 
+            src="https://avatars.githubusercontent.com/u/51770634?v=4" 
             alt="Luiz Gustavo" 
             className="w-20 h-20 rounded-full object-cover border-2 border-gray-300 shadow-md"
           />
